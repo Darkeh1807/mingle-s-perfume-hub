@@ -94,7 +94,7 @@ function initScrollAnimations() {
  * Cart
  */
 function initCart() {
-  const WHATSAPP_NUMBER = '233540925575'; // +233 (Ghana) + number without leading 0
+  const WHATSAPP_NUMBER = '233533913032'; // +233 (Ghana) + number without leading 0
 
   // State
   const cart = []; // [{ name, price, priceNum, imgSrc, qty }]
