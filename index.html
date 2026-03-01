@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mingle's Closet - Exquisite fragrances for the discerning soul.">
+  <title>Mingle's Closet | Haute Parfumerie</title>
+
+  <!-- Google Fonts - Inter & Playfair Display -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <nav class="nav container">
+      <div class="nav-left">
+        <a href="#collections" class="nav-link">Collections</a>
+        <a href="#about" class="nav-link">The Maison</a>
+      </div>
+      
+      <a href="/" class="nav-logo">
+        <span>Mingle's Closet</span>
+      </a>
+
+      <div class="nav-right">
+        <div class="nav-actions">
+          <button class="icon-btn theme-toggle" aria-label="Toggle theme">
+            <i data-lucide="moon"></i>
+          </button>
+          <button class="icon-btn cart-toggle" aria-label="Shopping Cart">
+            <i data-lucide="shopping-bag"></i>
+            <span class="cart-count">0</span>
+          </button>
+        </div>
+        <button class="nav-toggle" aria-label="Toggle menu">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <div class="mobile-menu-content">
+      <a href="#collections" class="mobile-link">Collections</a>
+      <a href="#about" class="mobile-link">The Maison</a>
+    </div>
+  </div>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-bg-overlay"></div>
+      <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?w=1600&auto=format&fit=crop" alt="Luxury Perfume Bottle" class="hero-img">
+      
+      <div class="container hero-container">
+        <div class="hero-content animate-on-scroll">
+          <span class="hero-subtitle">Essence of Elegance</span>
+          <h1 class="hero-title">
+            Find Your <br>
+            <span class="serif-italic">Signature</span> Scent
+          </h1>
+          <p class="hero-description">
+            Discover a curated collection of rare extraits and artisanal scents, 
+            crafted in the heart of Grasse.
+          </p>
+          <div class="hero-actions">
+            <a href="#collections" class="btn btn-primary btn-lg">Explore Collections</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brands/Heritage Bar -->
+    <section class="heritage-bar">
+      <div class="container">
+        <div class="heritage-grid">
+          <span>Grasse, France</span>
+          <div class="dot"></div>
+          <span>Vegan & Cruelty Free</span>
+          <div class="dot"></div>
+          <span>Sustainable Sourcing</span>
+          <div class="dot"></div>
+          <span>Hand-Poured Extraits</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Collections -->
+    <section class="section" id="collections">
+      <div class="container">
+        <div class="section-header animate-on-scroll">
+          <span class="section-badge">Curated</span>
+          <h2 class="section-title">The Collections</h2>
+          <p class="section-description">Every scent tells a story of distant lands and intimate moments.</p>
+        </div>
+
+        <div class="product-grid stagger-children">
+          <!-- Product 1 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?w=800&auto=format&fit=crop" alt="Noir Absolute">
+              <button class="quick-add" aria-label="Add to bag">
+                <i data-lucide="plus"></i>
+              </button>
+            </div>
+            <div class="product-info">
+              <span class="product-category">Woody • Spicy</span>
+              <h3 class="product-name">Noir Absolute</h3>
+              <p class="product-price">$240.00</p>
+            </div>
+          </div>
+
+          <!-- Product 2 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img src="https://images.unsplash.com/photo-1523293182086-7651a899d37f?w=800&auto=format&fit=crop" alt="Soleil Blanc">
+              <button class="quick-add" aria-label="Add to bag">
+                <i data-lucide="plus"></i>
+              </button>
+              <span class="product-badge">New</span>
+            </div>
+            <div class="product-info">
+              <span class="product-category">Floral • Solar</span>
+              <h3 class="product-name">Soleil Blanc</h3>
+              <p class="product-price">$195.00</p>
+            </div>
+          </div>
+
+          <!-- Product 3 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?w=800&auto=format&fit=crop" alt="Mystic Oud">
+              <button class="quick-add" aria-label="Add to bag">
+                <i data-lucide="plus"></i>
+              </button>
+            </div>
+            <div class="product-info">
+              <span class="product-category">Oriental • Smokey</span>
+              <h3 class="product-name">Mystic Oud</h3>
+              <p class="product-price">$285.00</p>
+            </div>
+          </div>
+
+          <!-- Product 4 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img src="https://images.unsplash.com/photo-1585120040315-2241b774ad0f?w=800&auto=format&fit=crop" alt="Rose Ethereal">
+              <button class="quick-add" aria-label="Add to bag">
+                <i data-lucide="plus"></i>
+              </button>
+            </div>
+            <div class="product-info">
+              <span class="product-category">Floral • Musk</span>
+              <h3 class="product-name">Rose Ethereal</h3>
+              <p class="product-price">$210.00</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- The Art of Scent -->
+    <section class="art-section" id="about">
+      <div class="container">
+        <div class="art-grid">
+          <div class="art-image animate-on-scroll">
+            <img src="https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?w=1000&auto=format&fit=crop" alt="The process">
+          </div>
+          <div class="art-content animate-on-scroll">
+            <span class="section-badge">Our Heritage</span>
+            <h2 class="art-title">The Art of <span class="serif-italic">Slow</span> Perfumery</h2>
+            <p>At Mingle's Closet, we believe fragrance is a silent language. Each bottle is the result of months of maceration, using only the finest raw materials ethically sourced from around the globe.</p>
+            <p>Our Master Perfumer, Claire Valmont, balances traditional French techniques with modern molecular science to create scents that linger in memory long after they leave the skin.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section bg-alt">
+      <div class="container">
+        <div class="testimonial-slider animate-on-scroll">
+          <i data-lucide="quote" class="quote-icon"></i>
+          <p class="testimonial-text">"Noir Absolute is more than a perfume; it's a second skin. I've never received so many compliments in my life."</p>
+          <div class="testimonial-author">
+            <strong>Julianne V.</strong>
+            <span>Verified Collector</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="section-header animate-on-scroll">
+          <span class="section-badge">Reach Out</span>
+          <h2 class="section-title">Get in Touch</h2>
+          <p class="section-description">We'd love to hear from you. Reach us through any of the channels below.</p>
+        </div>
+        <div class="contact-grid animate-on-scroll">
+          <div class="contact-card">
+            <div class="contact-icon">
+              <i data-lucide="phone"></i>
+            </div>
+            <h4 class="contact-label">Phone</h4>
+            <a href="tel:+233540925575" class="contact-value">+233 54 092 5575</a>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon">
+              <i data-lucide="mail"></i>
+            </div>
+            <h4 class="contact-label">Email</h4>
+            <a href="mailto:hello@minglescloset.com" class="contact-value">hello@minglescloset.com</a>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon">
+              <i data-lucide="message-circle"></i>
+            </div>
+            <h4 class="contact-label">WhatsApp</h4>
+            <a href="https://wa.me/233540925575" target="_blank" class="contact-value">Chat with us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+
+      <div class="footer-top">
+        <a href="/" class="footer-logo">Mingle's Closet</a>
+        <p class="footer-tagline">
+          Crafting timeless olfactory experiences since 1994.<br>
+          Curated fragrances, shipped worldwide.
+        </p>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+          <a href="#" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-divider"></div>
+
+      <div class="footer-bottom">
+        <nav class="footer-nav">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookies</a>
+        </nav>
+        <p>&copy; 2024 Mingle's Closet. All rights reserved.</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Cart Panel -->
+  <div class="cart-overlay" id="cart-overlay"></div>
+  <aside class="cart-panel" id="cart-panel" aria-label="Shopping Cart">
+    <div class="cart-panel-header">
+      <h3 class="cart-panel-title">Your Bag</h3>
+      <button class="icon-btn cart-close" id="cart-close" aria-label="Close cart">
+        <i data-lucide="x"></i>
+      </button>
+    </div>
+
+    <div class="cart-items" id="cart-items">
+      <p class="cart-empty">Your bag is empty.</p>
+    </div>
+
+    <div class="cart-footer" id="cart-footer">
+      <div class="cart-total-row">
+        <span>Total</span>
+        <span id="cart-total-price">$0.00</span>
+      </div>
+      <button class="btn btn-primary btn-block cart-whatsapp" id="cart-whatsapp">
+        <i data-lucide="message-circle"></i>
+        &nbsp; Order via WhatsApp
+      </button>
+    </div>
+  </aside>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
